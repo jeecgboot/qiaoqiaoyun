@@ -12,6 +12,9 @@ Latest Version: 2.4.0 (Release Date: 2026-11-10)
 [![GitHub forks](https://img.shields.io/github/forks/jeecgboot/qiaoqiaoyun.svg?style=social&label=Fork)](https://github.com/jeecgboot/qiaoqiaoyun)
 [![](https://img.shields.io/badge/blog-Free%20Low--Code%20Platform-orange.svg)](https://jeecg.com/download)
 
+> [!TIP]
+> **🚀 New: [Prompt2App](https://prompt2app.dev/?utm_source=github_qiaoqiaoyun&utm_medium=readme) — describe an app in one sentence, and AI builds the whole thing for you.** No coding needed, generated online and ready to use. [Try it free →](https://prompt2app.dev/?utm_source=github_qiaoqiaoyun&utm_medium=readme)
+
 
 On January 12, 2026, Qiaoqiao Cloud officially released its brand-new version v2.3.0! The biggest highlight of this release is that the platform is now permanently free, breaking the multiple limitations on the number of users, applications, and forms commonly found in traditional low-code platforms, achieving truly zero-threshold and zero-cost usage.
 

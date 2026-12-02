@@ -10,6 +10,9 @@
 [![GitHub forks](https://img.shields.io/github/forks/jeecgboot/qiaoqiaoyun.svg?style=social&label=Fork)](https://github.com/jeecgboot/qiaoqiaoyun)
 [![](https://img.shields.io/badge/blog-免费低代码平台-orange.svg)](https://jeecg.com/download)
 
+> [!TIP]
+> **🚀 新品推荐：[Prompt2App](https://prompt2app.dev/?utm_source=github_qiaoqiaoyun&utm_medium=readme) —— 说一句话，AI 帮你生成完整应用。** 不用写代码，在线生成、即刻可用，[立即免费体验 →](https://prompt2app.dev/?utm_source=github_qiaoqiaoyun&utm_medium=readme)
+
 敲敲云是一款 **完全免费** 的零代码应用搭建平台，助力企业快速搭建业务系统和构建AI应用。用户无需编码，即可快速拖拽出复杂业务系统，5分钟可搭建一套CRM系统！她集成了**零代码应用**、**AI应用平台**和**AI知识库**，拥有完善的**表单引擎**、**流程引擎**、**仪表盘引擎**、**大屏&报表**，可满足企业90%以上的业务场景需求。
 
 ```
